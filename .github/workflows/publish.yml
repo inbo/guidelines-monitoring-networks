@@ -7,12 +7,12 @@ jobs:
     runs-on: ubuntu-latest
     name: Publish Logseq Graph
     steps:
-      - uses: actions/checkout@v4
-      - uses: logseq/publish-spa@v0.3.0
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+      - uses: logseq/publish-spa@edf2903ebde1bc1e19f06e5889942d2f49079607 # v0.3.0
       - name: Add a nojekyll file # to make sure asset paths are correctly identified
         run: touch $GITHUB_WORKSPACE/www/.nojekyll
       - name: Deploy 🚀
-        uses: JamesIves/github-pages-deploy-action@v4
+        uses: JamesIves/github-pages-deploy-action@d92aa235d04922e8f08b40ce78cc5442fcfbfa2f # v4
         with:
           folder: www
           single-commit: true
